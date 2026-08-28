@@ -207,58 +207,15 @@ Downloaded music is saved to the selected download directory.
 
 The final structure depends on the configured organization settings.
 
-Example:
-
-Downloads/
-│
-├── Artist Name/
-│   └── Album Name/
-│       ├── 01 - Song One.mp3
-│       ├── 02 - Song Two.mp3
-│       └── 03 - Song Three.mp3
-│
-└── Another Artist/
-    └── Another Album/
-        └── 01 - Another Song.mp3
 ⚙️ Configuration
 
 The application allows the user to select where downloaded music should be stored.
-
-Example:
-
-C:\Users\Username\Music\YouTube Music
 
 Use the Browse button in the GUI to select another folder.
 
 🧱 Project Structure
 
 The project is structured as a C# desktop application.
-
-YouTubeMusicDownloader/
-│
-├── YouTubeMusicDownloader.sln
-│
-├── YouTubeMusicDownloader/
-│   │
-│   ├── Program.cs
-│   ├── MainForm.cs
-│   ├── MainForm.Designer.cs
-│   ├── MainForm.resx
-│   │
-│   ├── Downloader.cs
-│   ├── Metadata.cs
-│   ├── AlbumArt.cs
-│   ├── Playlist.cs
-│   │
-│   ├── Properties/
-│   │   ├── AssemblyInfo.cs
-│   │   └── Resources.resx
-│   │
-│   └── bin/
-│
-├── README.md
-├── LICENSE
-└── .gitignore
 
 Note: If your current source files use different class names, update this section to match the actual files in your project.
 
