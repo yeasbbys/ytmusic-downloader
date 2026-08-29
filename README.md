@@ -227,7 +227,7 @@ Visual Studio 2022 or newer
 Internet connection
 Required downloader dependencies used by the project
 Clone the Repository
-git clone https://github.com/yeasbbys/YouTubeMusicDownloader.git
+git clone https://github.com/yeasbbys//ytmusic-downloader.git
 
 Enter the project directory:
 
